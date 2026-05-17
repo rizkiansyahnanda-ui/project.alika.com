@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Golden Journey | ❤️</title>
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <canvas id="heartCanvas"></canvas>
+
+    <nav class="luxury-nav">
+        <div class="nav-logo">SURPRISE</div>
+        <div class="nav-links">
+            <button class="nav-btn active" data-target="page-home">Beranda</button>
+            <button class="nav-btn" data-target="page-letter">Surat Cinta</button>
+            <button class="nav-btn" data-target="page-quiz">Kuis Love</button>
+        </div>
+    </nav>
+
+    <div class="luxury-wrapper">
+        
+        <section id="page-home" class="page-content active">
+            <header>
+                <h1 class="main-title">SPECIAL FOR YOU</h1>
+                <div class="gold-divider"></div>
+            </header>
+            <div class="premium-photo-frame">
+                <img src="https://images.unsplash.com/photo-1518199266791-5375a83190b7?w=800" alt="Main Photo">
+            </div>
+            <p class="intro-text">Website ini dibuat khusus untuk merayakan setiap detik, tawa, dan cerita yang telah kita lewati bersama. Jelajahi setiap halaman yang ada di menu atas ya❤️</p>
+        </section>
+
+        <section id="page-letter" class="page-content">
+            <header>
+                <h2 class="section-title">A PRIVATE LETTER</h2>
+                <p class="subtitle">Buka amplop ini untuk membaca pesan rahasiaku.</p>
+            </header>
+            <div class="envelope-wrapper" id="envelope">
+                <div class="envelope-text">Sentuh untuk membuka surat...✉️</div>
+            </div>
+            <div class="letter-box hidden" id="letterBox">
+                <div class="letter-content">
+                    <h3>Dear Alika,</h3>
+                    <p>Lewat baris tulisan ini, aku cuma mau menuangkan sedikit dari banyak hal yang seringkali sulit aku ucapkan langsung lewat kata-kata. Kamu tahu, di antara perempuan di dunia ini, aku selalu menganggap pertemuan kita adalah salah satu takdir paling indah yang pernah semesta berikan ke dalam hidup aku maupun hidup kamu.</p>
+                    <p>Terima kasih banyak, Terima kasih karena sudah menjadi sosok perempuan yang sangat kuat. Terima kasih karena selalu sabar menghadapi segala kurangku, dan tetap memilih bertahan di sampingku bahkan di hari-hari yang mungkin gak mudah buat kita lewatkan bersama. Kehadiran kamu itu bukan cuma sekadar status atau pelengkap hari, tapi kamu adalah rumah tempat aku pulang, ketenangan di tengah bisingnya dunia, dan alasan utama kenapa aku selalu bersemangat menyambut masalah apapun itu.</p>
+                    <p>Aku bersyukur bisa mengenal tawamu, mendengar cerita-ceritamu, dan berbagi mimpi bersamamu. Setiap kali aku melihat senyum kamu, rasanya semua lelah dan beratnya duniaku langsung menguap begitu aja. Kamu berharga, sangat berharga, dan aku berharap kamu gak pernah melupakan hal itu.</p>
+                    <p>Mungkin website ini sederhana, tapi setiap fungsi, warna, dan baris kode di dalamnya sengaja aku rakit satu per satu sambil terus mengingat wajah dan kebaikanmu. Aku gak tahu apa yang akan terjadi di masa depan nanti, tapi satu hal yang pasti: selama aku bisa, aku ingin terus menggenggam tanganmu, melewati setiap musim kehidupan, dan terus jatuh cinta sama kamu dengan cara yang sama setiap harinya.</p>
+                    <p>Tetap jadi kamu yang seperti ini ya dan menjadi lebih baik lagi kedepannya Jangan pernah merasa sendiri, karena di sini, selalu ada aku yang siap mendukungmu dan menyayangimu dengan utuh.</p>                     
+                    <p class="signature">With endless love, <br><strong>Boyfriends ✨</strong></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="page-quiz" class="page-content">
+            <header>
+                <h2 class="section-title">THE LOVE JOURNEY WE</h2>
+                <p class="subtitle">Jawab semua pertanyaan ini untuk melihat kejutan akhir!</p>
+            </header>
+            
+            <div class="quiz-container">
+                <div class="quiz-progress">Pertanyaan <span id="current-question-num">1</span> dari 3</div>
+
+                <div class="quiz-slide active" id="slide-1">
+                    <h4>Kapan atau di mana pertama kali kita kenalan? 🤔</h4>
+                    <div class="quiz-answers-vertical">
+                        <button class="btn-ans" onclick="jawabanSalah(this)">Di Caffe Shop 😜</button>
+                        <button class="btn-ans" onclick="jawabanBenar(1)">Di Whatsapp❤️</button>
+                        <button class="btn-ans" onclick="jawabanSalah(this)">Di Kenalin Temen 😤</button>
+                    </div>
+                </div>
+
+                <div class="quiz-slide" id="slide-2">
+                    <h4>Apa hal yang paling sering bikin aku makin sayang sama kamu? 🥰</h4>
+                    <div class="quiz-answers-vertical">
+                        <button class="btn-ans" onclick="jawabanBenar(2)">Senyuman kamu,perhatian kecilmu, dan rasa peduli kamu❤️</button>
+                        <button class="btn-ans" onclick="jawabanSalah(this)">Karena kamu suka jajanin aku 🍔</button>
+                        <button class="btn-ans" onclick="jawabanSalah(this)">Karena banyak duit 😤</button>
+                    </div>
+                </div>
+
+                <div class="quiz-slide" id="slide-3">
+                    <h4>Pertanyaan terakhir: Apakah kamu mau kita terus bareng-bareng sampai nanti?</h4>
+                    <div class="quiz-answers">
+                        <button class="btn-premium" id="btn-yes">Mau Banget! ❤️</button>
+                        <button class="btn-premium btn-secondary" id="id-btn-no">Nggak Mau 😜</button>
+                    </div>
+                </div>
+
+                <div class="quiz-controls">
+                    <p id="quiz-feedback" class="feedback-text"></p>
+                    <button class="btn-premium btn-next hidden" id="btn-next" disabled>Pertanyaan Selanjutnya ✨</button>
+                </div>
+
+                <div id="quiz-result" class="hidden"></div>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2026 By:Nanda Rizkiansyah
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
